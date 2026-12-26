@@ -1,0 +1,26 @@
+Yes, you can add text to your GitHub repositories directly from your iPhone using the official GitHub Mobile app. You can either edit existing files (like a README) or create a brand-new file with text content.
+
+✏️ Edit an Existing File
+
+The GitHub Mobile app allows you to edit any file that contains text, code, or Markdown.
+
+1. Open the GitHub Mobile app and navigate to your repository.
+2. Tap "Browse code" and open the file you want to change (e.g., README.md).
+3. Tap the dropdown menu (often an ellipsis or pencil icon) in the top-right corner to start editing.
+4. Make your changes, then tap "Commit" to save them directly to the branch you're viewing.
+
+📄 Create a New File with Text
+
+You can also add a completely new text file to a repository from the app:
+
+1. Open your repository in the app and navigate to the folder where you want the file.
+2. Tap the "+" button (or "Add file") and select "Create new file".
+3. Give your file a name (e.g., notes.md) and type or paste your text into the editor.
+4. Tap "Commit new file" to save it to your repository.
+
+⚠️ Things to Keep in Mind
+
+· The mobile editor is best for text, Markdown, and code. It is not suitable for binary files like images or PDFs.
+· The app is designed for quick edits and file creation, but for complex multi-file changes, a desktop environment is usually more practical.
+
+In short, the GitHub Mobile app gives you a convenient way to add or update text in your repositories straight from your iPhone.
